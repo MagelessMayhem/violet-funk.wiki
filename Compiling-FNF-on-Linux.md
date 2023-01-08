@@ -1,8 +1,8 @@
 This repository's wiki discusses how to build FNF on Linux.
 
-The first thing you'll need is Haxe. On Gentoo, out of the box, the standard `dev-lang/haxe` package installs haxelib as a minimal Neko binary rather than a standalone; this can be circumvented by installing it with the `nostrip` feature:
+The first thing you'll need is Haxe.
 
-`FEATURES="nostrip" sudo emerge dev-lang/haxe`
+As of `>=dev-lang/haxe-4.2.5-r1`, the Haxe ebuild will install Haxe without further stripping the binaries; this restores the functionality of the Haxe Library Manager (haxelib). This means you can finally build FNF on Gentoo without compiling and installing Haxe directly from source.
 
 On other distributions, Haxe may either be in the distribution's repositories, or it may not be, in which case you'd need to compile Haxe from source. Below is a list of distributions that package Haxe along with how to install Haxe on them:
 
